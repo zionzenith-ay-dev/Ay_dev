@@ -6,8 +6,7 @@
     * Skills - - - - Analystics, AI Engr(ML-DL-NLP), Fullstack (JS, PHP, Py)
     * Background - - Genetics & Bioinfirmatics
       
-* Current Project - - - www.bipnov.com  
-* Current Project  - - - www.iqskool.com
+* Current Brands  - - - www.bipnov.com  &   www.iqskool.com
 * Proposed - - -   Kz - Vz
 * ebook -
 
