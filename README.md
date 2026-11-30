@@ -1,9 +1,15 @@
 
 # A. My Quick Profile  ==================================== 
 # 1. Ay-Dev Core Projects ----- Corporate Brands (Active)
+
+* Freelancing & Applied Skills 
+    * Skills - - - - Analystics, AI Engr(ML-DL-NLP), Fullstack (JS, PHP, Py)
+    * Background - - Genetics & Bioinfirmatics
+      
 * Current Project - - - www.bipnov.com  
 * Current Project  - - - www.iqskool.com
-* Proposed - - -   ebook -  Kz - Vz 
+* Proposed - - -   Kz - Vz
+* ebook -
 
 # 2. Completed Projects ---------- Client Projects 
     1. school result
